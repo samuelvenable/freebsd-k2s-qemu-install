@@ -2,7 +2,7 @@
 service sshd stop
 service sshd onestop
 pkg update -f
-pkg install -y xorg-minimal twm xterm xclock virtio-gpu-qemu-kmod xf86-video-scfb git llvm gmake cmake pkgconf glew libGLU mesa-libs libogg libvorbis vorbis-tools libmodplug libX11 libXrandr libXinerama libffi sdl2 sdl2_mixer
+pkg install -y xorg-minimal twm xterm xclock virtio-gpu-qemu-kmod xf86-video-scfb git llvm gmake cmake pkgconf glew libGLU mesa-libs libogg libvorbis vorbis-tools libmodplug libX11 libXrandr libXinerama glm libffi sdl2 sdl2_mixer
 git clone https://github.com/samuelvenable/k2s /root/k2s && cd /root/k2s && gmake && cd /root
 sysrc -f /boot/loader.conf virtio_gpu_qemu_load="YES"
 echo 'hw.virtio_gpu_qemu.width="640"' >> /boot/loader.conf
