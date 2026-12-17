@@ -34,6 +34,7 @@ echo 'kern.vt.color.15.rgb="#000000"' >> /boot/loader.conf
 echo 'kern.suspend_blocked=1' >> /etc/sysctl.conf
 echo 'kern.corefile=/dev/null' >> /etc/sysctl.conf
 echo 'kern.coredump=0' >> /etc/sysctl.conf
+sysrc rc_startmsgs="NO"
 sysrc hostname="freebsd"
 sysrc sshd_enable="NO"
 sysrc dumpdev="NO"
