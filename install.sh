@@ -36,6 +36,7 @@ echo 'kern.corefile=/dev/null' >> /etc/sysctl.conf
 echo 'kern.coredump=0' >> /etc/sysctl.conf
 sysrc rc_startmsgs="NO"
 sysrc hostname="freebsd"
+sysrc dbus_enable="YES"
 sysrc sshd_enable="NO"
 sysrc dumpdev="NO"
 pw usermod root -w none
