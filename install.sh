@@ -31,10 +31,9 @@ echo '        Depth    24' >> /usr/local/etc/X11/xorg.conf.d/driver-scfb.conf
 echo '        Modes    "640x480"' >> /usr/local/etc/X11/xorg.conf.d/driver-scfb.conf
 echo '    EndSubSection' >> /usr/local/etc/X11/xorg.conf.d/driver-scfb.conf
 echo 'EndSection' >> /usr/local/etc/X11/xorg.conf.d/driver-scfb.conf
-echo 'autologin:\' > /etc/gettytab
-echo '    :al=root:\' >> /etc/gettytab
-echo '    :tc=Pc:' >> /etc/gettytab
-echo 'ttyv1 "/usr/libexec/getty autologin" xterm onifexists secure' > /etc/ttys
+echo 'autologin:\' >> /etc/gettytab
+echo '    :ht:np:sp#115200:al=freebsd' >> /etc/gettytab
+sed -i '' '/^ttyv1/s/Pc/autologin/' /etc/ttys
 echo 'BorderWidth 0' > /root/.twmrc
 echo 'FramePadding 0' >> /root/.twmrc
 echo 'TitleButtonBorderWidth 0' >> /root/.twmrc
