@@ -32,7 +32,7 @@ echo '        Modes    "640x480"' >> /usr/local/etc/X11/xorg.conf.d/driver-scfb.
 echo '    EndSubSection' >> /usr/local/etc/X11/xorg.conf.d/driver-scfb.conf
 echo 'EndSection' >> /usr/local/etc/X11/xorg.conf.d/driver-scfb.conf
 echo 'autologin:\' >> /etc/gettytab
-echo '    :ht:np:sp#115200:al=freebsd' >> /etc/gettytab
+echo '    :ht:np:sp#115200:al=root' >> /etc/gettytab
 sed -i '' '/^ttyv1/s/Pc/autologin/' /etc/ttys
 echo 'BorderWidth 0' > /root/.twmrc
 echo 'FramePadding 0' >> /root/.twmrc
