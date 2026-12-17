@@ -39,6 +39,7 @@ echo 'FramePadding 0' >> /root/.twmrc
 echo 'TitleButtonBorderWidth 0' >> /root/.twmrc
 echo 'NoTitleHighlight' >> /root/.twmrc
 echo '#!/bin/sh' > /root/.shrc
+echo 'startx -- -nocursor' >> /root/.shrc
 echo '/root/k2s/out/k2s' >> /root/.shrc
 echo 'shutdown -p now' >> /root/.shrc
 chmod u+x /root/.shrc
